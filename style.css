@@ -112,7 +112,8 @@ body {
     text-decoration: none;
 }
 
-#links {
+#links,
+.about-home {
     max-width: 900px;
     width: auto;
     display: block;
@@ -1296,7 +1297,7 @@ body.dark-theme-compatibility .thumbnail-wrapper {
     }
 }
 
-/* ===== Bloques de sección (Proyectos / Fuera del lab) ===== */
+/* ===== Bloques de sección ===== */
 .section-block {
     max-width: 900px;
     margin: 3.4em auto 0;
@@ -1620,21 +1621,20 @@ html {
     margin: 0;
 }
 
-.sidenav__role {
-    font-size: 0.82em;
-    line-height: 1.4;
-    opacity: 0.85;
-    max-width: 21ch;
-    margin: 0.45em auto 0;
-    /* evita que quede "Physics ·" solo en la primera línea */
-    text-wrap: balance;
+.language-switch:not([hidden]) {
+    display: inline-block;
+    margin-top: 0.6em;
+    padding: 0.35em 0.55em;
+    font-size: 0.875em;
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
 }
 
 .sidenav__label {
     font-size: 0.68em;
     letter-spacing: 0.14em;
     text-transform: uppercase;
-    opacity: 0.45;
+    opacity: 0.7;
     margin: 0 0 0.6em;
     padding-left: 0.7em;
 }
@@ -1699,8 +1699,7 @@ html {
 }
 
 /* solo existen en pantallas angostas (ver @media): en escritorio el CV vive en el pie del panel */
-.sidenav__cvtab,
-.sidenav__wordmark {
+.sidenav__cvtab {
     display: none;
 }
 
@@ -1755,7 +1754,7 @@ html {
     font-variation-settings: 'opsz' 36;
     font-style: italic;
     font-weight: 400;
-    font-size: clamp(1.5rem, 1.1rem + 1.1vw, 2.1rem);
+    font-size: clamp(1.65rem, 1.15rem + 1.3vw, 2.4rem);
     line-height: 1.3;
     text-wrap: balance;
     color: #1A0703;
@@ -1768,22 +1767,8 @@ html {
     line-height: 1.4;
     color: #1A0703;
     opacity: 0.92;
-    margin: 1.05em 0 0;
-    /* sin max-width propio: hereda la medida del bloque y entra en una línea.
-       balance reparte parejo cuando la pantalla la obliga a envolver. */
+    margin: 0.6em 0 0;
     text-wrap: balance;
-}
-
-/* con la frase grande arriba, el titular baja a subtítulo y se acerca a ella */
-.hero__main + .hero__detail {
-    margin-top: 0.6em;
-}
-
-.hero__sub {
-    font-size: 0.88em;
-    line-height: 1.5;
-    opacity: 0.65;
-    margin: 0.95em 0 0;
 }
 
 /* las secciones dentro de la columna ya no se centran solas */
@@ -1898,7 +1883,8 @@ html {
         transform 1.1s cubic-bezier(0.16, 1, 0.3, 1) calc(var(--i, 0) * 90ms);
 }
 
-.js .reveal.is-in {
+.js .reveal.is-in,
+.js .reveal:focus-within {
     opacity: 1;
     transform: none;
 }
@@ -1984,12 +1970,10 @@ html {
 .project-card__body.is-collapsed .project-card__desc {
     display: -webkit-box;
     -webkit-box-orient: vertical;
-    -webkit-line-clamp: 2;
-    line-clamp: 2;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
     overflow: hidden;
     margin-bottom: 0.5em;
-    -webkit-mask-image: linear-gradient(#000 calc(100% - 1.5em), transparent);
-    mask-image: linear-gradient(#000 calc(100% - 1.5em), transparent);
 }
 
 .worklist {
@@ -2044,6 +2028,10 @@ html {
        de 260px dejaba las tarjetas en ~280px, demasiado apretadas. ---- */
 @media (max-width: 1000px) {
 
+    .home {
+        scroll-padding-top: 7.25rem;
+    }
+
     /* minmax(0, 1fr) y no 1fr: con 1fr el mínimo de la columna es min-content,
        y la fila del panel la estiraba más ancha que la pantalla. */
     .layout {
@@ -2083,33 +2071,19 @@ html {
         flex-shrink: 0;
     }
 
-    /* el avatar identifica; el nombre pasa al hero y el h1 queda para lectores de pantalla */
-    .sidenav__name {
-        position: absolute;
-        width: 1px;
-        height: 1px;
-        overflow: hidden;
-        clip-path: inset(50%);
-        white-space: nowrap;
-    }
-
     .sidenav__portrait {
         width: 52px;
         height: 52px;
         margin: 0;
     }
 
-    /* foto + "Kier" van pegados en la barra, como un logo: el nombre no flota suelto */
-    .sidenav__wordmark {
-        display: block;
-        font-family: var(--font-serif);
-        font-variation-settings: 'opsz' 48;
+    .sidenav__name {
         font-size: 1.3rem;
-        font-weight: 600;
-        line-height: 1;
-        letter-spacing: -0.02em;
-        color: #1A0703;
         white-space: nowrap;
+    }
+
+    .language-switch:not([hidden]) {
+        margin: 0 0 0 auto;
     }
 
     .sidenav__cvtab {
@@ -2120,7 +2094,6 @@ html {
         font-weight: 700;
     }
 
-    .sidenav__role,
     .sidenav__label,
     .sidenav__also {
         display: none;
@@ -2141,13 +2114,6 @@ html {
 
     .sidenav__nav::-webkit-scrollbar {
         display: none;
-    }
-
-    /* el ítem que queda a medias se desvanece en vez de cortarse seco:
-       señala que la navegación sigue, y no choca con el CV */
-    .sidenav__nav {
-        -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent);
-        mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent);
     }
 
     /* los dos grupos se aplanan en una sola fila: así todas las pestañas tienen la misma separación */
@@ -2177,6 +2143,10 @@ html {
         border-bottom-color: #1A0703;
     }
 
+    .sidenav li a:focus-visible {
+        outline-offset: -2px;
+    }
+
     .sidenav__foot {
         display: none;
     }
@@ -2197,7 +2167,7 @@ html {
     }
 
     .hero__main {
-        font-size: clamp(1.3rem, 1.05rem + 1.1vw, 1.75rem);
+        font-size: clamp(1.5rem, 1.15rem + 1.1vw, 1.95rem);
     }
 
     .hero__detail {
@@ -2211,20 +2181,32 @@ html {
 
     /* en móvil "Más trabajos" ocupa el mismo ancho que las tarjetas */
     .worklist-title {
+        box-sizing: border-box;
         max-width: none;
         width: 100%;
     }
 
     .content .section-block,
-    .content .hero {
-        scroll-margin-top: 4.5rem;
+    .content .project-card[id] {
+        scroll-margin-top: 0.5rem;
     }
 }
 
-/* "Fuera del lab" son 3 tarjetas: que entren las que quepan sin bajar de 260px.
+@media (max-width: 520px) {
+    .home {
+        scroll-padding-top: 9.5rem;
+    }
+
+    .sidenav__nav,
+    .sidenav ul {
+        flex-wrap: wrap;
+    }
+}
+
+/* En la sección creativa hay 3 tarjetas: que entren las que quepan sin bajar de 260px.
    auto-fit colapsa las pistas vacías, así que con 3 items nunca pasa de 3 en fila. */
 #fuera-del-lab .project-grid {
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
 }
 
 /* ==========================================================================

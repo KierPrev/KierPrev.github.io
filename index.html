@@ -1,28 +1,32 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en" class="home">
 
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Lu Preve — Física · Instrumentación y sistemas de medición</title>
+  <title>Lu Preve — Projects &amp; creative work</title>
   <meta name="description"
-    content="Lu Preve — diseño y construyo sistemas de medición: setups experimentales, instrumentación y el código que convierte datos en resultados. Licenciatura en Física (UNSL), tesis en magnetobiología en curso.">
+    content="I like making things that don’t exist yet. I’m Lu Preve, based in Argentina and finishing my physics degree. Here’s a bit of what I make, from experiments and code to fiction and music.">
 
   <meta name="theme-color" content="#F1F7F5">
+  <link rel="canonical" href="https://kier.ar/">
 
   <!-- Open Graph / redes sociales -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://kier.ar/">
-  <meta property="og:title" content="Lu Preve — Física · Instrumentación y sistemas de medición">
+  <meta property="og:title" content="Lu Preve — Projects &amp; creative work">
   <meta property="og:description"
-    content="Diseño y construyo sistemas de medición: setups experimentales, instrumentación y el código que convierte datos en resultados. Licenciatura en Física (UNSL), tesis en magnetobiología en curso.">
+    content="I like making things that don’t exist yet. Experiments, code, fiction and music by Lu Preve.">
   <meta property="og:image" content="https://kier.ar/Fotos/ParaPerfil.jpg">
-  <meta property="og:locale" content="es_AR">
+  <meta property="og:image:alt" content="Portrait of Lu Preve">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="es_AR">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Lu Preve — Física · Instrumentación y sistemas de medición">
+  <meta name="twitter:title" content="Lu Preve — Projects &amp; creative work">
   <meta name="twitter:description"
-    content="Diseño y construyo sistemas de medición: setups experimentales, instrumentación y el código que convierte datos en resultados.">
+    content="I like making things that don’t exist yet. Experiments, code, fiction and music by Lu Preve.">
   <meta name="twitter:image" content="https://kier.ar/Fotos/ParaPerfil.jpg">
+  <meta name="twitter:image:alt" content="Portrait of Lu Preve">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -31,15 +35,14 @@
   {
     "@context": "https://schema.org",
     "@type": "Person",
-    "name": "Kier Preve",
+    "name": "Lu Preve",
     "givenName": "Kiernan",
     "familyName": "Preve",
-    "alternateName": ["Kiernan Elizabeth Preve", "Kier Preve", "K. E. Preve", "Lu Preve"],
+    "alternateName": ["Kiernan Elizabeth Preve", "Kier Preve", "K. E. Preve"],
     "url": "https://kier.ar",
     "image": "https://kier.ar/Fotos/ParaPerfil.jpg",
     "email": "contact@kier.ar",
-    "jobTitle": "Experimental physicist — instrumentation and measurement systems",
-    "description": "I design and build measurement systems end to end: experimental setups, instrumentation, and the code that turns data into results. Physics degree candidate at Universidad Nacional de San Luis, with a thesis in progress on the effect of static magnetic fields on Zea mays germination. Also a novelist and music producer.",
+    "description": "Lu Preve is based in Argentina and is finishing a physics degree at Universidad Nacional de San Luis. Her work includes experimental systems, code, fiction and music.",
     "nationality": {
       "@type": "Country",
       "name": "Argentina"
@@ -50,10 +53,6 @@
       "alternateName": "UNSL",
       "url": "https://www.unsl.edu.ar/"
     },
-    "alumniOf": {
-      "@type": "CollegeOrUniversity",
-      "name": "Universidad Nacional de San Luis"
-    },
     "knowsAbout": [
       "Measurement systems",
       "Scientific instrumentation",
@@ -63,7 +62,9 @@
       "Magnetobiology",
       "Computer vision",
       "Scientific computing",
-      "Science communication"
+      "Science communication",
+      "Fiction writing",
+      "Music production"
     ],
     "knowsLanguage": ["es", "en"],
     "sameAs": [
@@ -85,7 +86,7 @@
 
 <body>
 
-  <a class="skip-link" href="#contenido" data-i18n="skip_link">Saltar al contenido</a>
+  <a class="skip-link" href="#contenido" data-i18n="skip_link">Skip to content</a>
 
   <div class="layout">
     <!-- pizarra con la ley de Faraday: adorno, arranca en el borde de la página y se funde con el fondo
@@ -96,41 +97,39 @@
     <!-- ============================================================
          PANEL LATERAL — lista todas las secciones a la vez.
          Son anclas: funciona sin JS y todo el contenido queda indexable.
-         En ≤860px se convierte en una barra sticky arriba.
+         En ≤1000px se convierte en una barra sticky arriba.
          ============================================================ -->
     <aside class="sidenav">
 
       <div class="sidenav__id">
         <div class="sidenav__portrait">
-          <img src="Fotos/ParaPerfil.jpg" alt="Retrato de Lu Preve">
+          <img src="Fotos/ParaPerfil.jpg" alt="">
         </div>
         <h1 class="sidenav__name">Lu Preve</h1>
-        <span class="sidenav__wordmark" aria-hidden="true">Lu Preve</span>
-        <p class="sidenav__role" data-i18n="sidenav_role">Física · Instrumentación y sistemas de medición</p>
+        <a class="language-switch" href="?lang=es" lang="es" hreflang="es" hidden>Español</a>
       </div>
 
-      <nav class="sidenav__nav" aria-label="Secciones">
+      <nav class="sidenav__nav" aria-label="Sections" data-i18n-label="sections_label">
         <div class="sidenav__group">
-          <p class="sidenav__label" data-i18n="nav_work">Trabajo</p>
+          <p class="sidenav__label" data-i18n="nav_work">Work</p>
           <ul>
-            <li><a href="#proyectos" data-i18n="projects">Proyectos</a></li>
-            <li><a href="#fuera-del-lab" data-i18n="creations_nav">Creaciones</a></li>
+            <li><a href="#proyectos" data-i18n="projects">Projects</a></li>
+            <li><a href="#fuera-del-lab" data-i18n="creations_nav">Creative work</a></li>
           </ul>
         </div>
         <div class="sidenav__group">
-          <p class="sidenav__label" data-i18n="nav_more">Más</p>
+          <p class="sidenav__label" data-i18n="nav_more">More</p>
           <ul>
-            <li><a class="about-link" href="unpocodemi.html" data-i18n="about">Acerca de mí</a></li>
+            <li><a class="about-link" href="aboutme.html" hreflang="en" data-i18n="about">About me</a></li>
             <li><a href="blog/index.html" data-i18n="blog">Blog</a></li>
-            <li><a id="openContact" href="contacto.html" role="button" aria-haspopup="dialog"
-                data-i18n="contact">Contacto</a></li>
-            <li class="sidenav__cvtab"><a class="cv-link" href="cv.pdf" target="_blank">CV</a></li>
+            <li><a id="openContact" href="contacto.html" data-i18n="contact">Contact</a></li>
+            <li class="sidenav__cvtab"><a class="cv-link" href="cv.pdf" target="_blank" rel="noopener">CV</a></li>
           </ul>
         </div>
       </nav>
 
       <p class="sidenav__foot">
-        <a class="sidenav__cv cv-link" href="cv.pdf" target="_blank">CV</a><span class="sidenav__also"><span
+        <a class="sidenav__cv cv-link" href="cv.pdf" target="_blank" rel="noopener">CV</a><span class="sidenav__also"><span
             class="sidenav__sep" aria-hidden="true">·</span><a href="https://github.com/KierPrev">GitHub</a><span
             class="sidenav__sep" aria-hidden="true">·</span><a
             href="https://www.linkedin.com/in/kiernanpreve/">LinkedIn</a></span>
@@ -141,43 +140,40 @@
     <!-- ============================================================
          COLUMNA DE CONTENIDO
          ============================================================ -->
-    <main class="content" id="contenido">
+    <main class="content" id="contenido" tabindex="-1">
 
       <header class="hero">
-        <p class="hero__main" data-i18n="tagline_also">La curiosidad nos va a salvar.</p>
-        <p class="hero__detail" data-i18n="tagline">Diseño y construyo sistemas de medición.</p>
-        <p class="hero__sub" data-i18n="tagline_sub">Licenciatura en Física (UNSL) · tesis en magnetobiología (en
-          curso).</p>
+        <p class="hero__main" data-i18n="tagline">I like making things that don’t exist yet.</p>
+        <p class="hero__detail" data-i18n="tagline_detail">My background is in physics.</p>
       </header>
 
       <!-- ===================== PROYECTOS ===================== -->
       <section class="section-block" id="proyectos">
-        <h2 class="block-title" data-i18n="projects_title">Proyectos</h2>
+        <h2 class="block-title" data-i18n="projects_title">Science &amp; technology</h2>
         <div class="project-grid">
 
           <!-- Tesis -->
           <article class="project-card">
             <div class="project-card__media">
               <img src="Tesis/setup-y-campo.jpg" loading="lazy"
-                alt="Mapa del campo Bz del imán de cerámica en un corte xz, medido contra simulado: núcleo rojo, dos lóbulos azules y líneas de campo. Abajo a la izquierda, un recuadro con la foto de la bandeja de exposición impresa en 3D y las semillas de maíz.">
+                data-i18n-alt="p_thesis_alt"
+                alt="Measured and simulated Bz field of the ceramic magnet in an xz cross-section, with a photo of the 3D-printed exposure tray and maize seeds.">
             </div>
             <div class="project-card__body">
-              <h3 class="project-card__title" data-i18n="p_thesis_title">Campos magnéticos y germinación de <i>Zea
-                  mays</i></h3>
-              <p class="project-card__desc" data-i18n="p_thesis_desc">Construí el experimento completo: torre de
-                exposición impresa en 3D, caracterización experimental y numérica de los imanes, un sistema propio de
-                adquisición de imágenes y visión por computadora para medir plántulas sin hacerlo a mano. Antes de
-                medir cualquier efecto corrí tres controles negativos de 72&nbsp;h (81 bandejas) para caracterizar el
-                piso de ruido del montaje.</p>
+              <h3 class="project-card__title" data-i18n="p_thesis_title">Magnetic fields and <i>Zea mays</i> germination</h3>
+              <p class="project-card__desc" data-i18n="p_thesis_desc">I built a 3D-printed exposure tower and a
+                custom imaging system to study how static magnetic fields affect maize germination. I wrote
+                computer vision software to measure seedlings and characterized the magnets through measurements
+                and simulations. I ran three 72-hour negative controls (81 trays) to estimate the setup’s
+                baseline variability before testing for effects.</p>
               <button type="button" class="more-btn" hidden aria-expanded="false"><span class="more-btn__open"
-                  data-i18n="read_more">Leer más</span><span class="more-btn__close"
-                  data-i18n="read_less">Leer menos</span></button>
-              <div class="project-tags" data-i18n="p_thesis_tags"><span>Diseño experimental</span><span>Impresión
-                  3D</span><span>Python</span><span>OpenCV</span><span>Estadística</span></div>
+                  data-i18n="read_more">Read more</span><span class="more-btn__close"
+                  data-i18n="read_less">Read less</span></button>
+              <div class="project-tags" data-i18n="p_thesis_tags"><span>Experimental design</span><span>3D printing</span><span>Python</span><span>OpenCV</span><span>Statistics</span></div>
               <div class="project-links">
-                <a href="tesis.html" data-i18n="cta_detail">Ver el proyecto</a>
+                <a href="tesis.html" data-i18n="cta_detail">View the project</a>
                 <a href="https://github.com/KierPrev/tesis-magnetobiologia-latex" target="_blank" rel="noopener"
-                  data-i18n="cta_latex">Repo LaTeX</a>
+                  data-i18n="cta_latex">LaTeX repo</a>
               </div>
             </div>
           </article>
@@ -186,24 +182,23 @@
           <article class="project-card">
             <div class="project-card__media">
               <img src="Arte/poster-magnetcoil.png" loading="lazy"
-                alt="Póster del proyecto MagnetCOIL: exposición magnética de S. cerevisiae con campos estáticos y alternos">
+                data-i18n-alt="p_magnetcoil_alt"
+                alt="MagnetCOIL poster on exposing S. cerevisiae to static and alternating magnetic fields.">
             </div>
             <div class="project-card__body">
-              <h3 class="project-card__title" data-i18n="p_magnetcoil_title">MagnetCOIL — exposición magnética de
-                <i>S. cerevisiae</i></h3>
-              <p class="project-card__desc" data-i18n="p_magnetcoil_desc">Medí si un campo estático sumado a uno
-                alterno modula la producción de CO₂ de un cultivo de levaduras. Caractericé la bobina
-                (10,95&nbsp;mH, respuesta lineal corriente–campo) y armé el control con ESP32 y Python: barrido de
-                frecuencia de 540 a 615&nbsp;Hz en pasos de 0,5&nbsp;Hz y registro del sensor de CO₂ en corridas de 10
-                minutos.</p>
+              <h3 class="project-card__title" data-i18n="p_magnetcoil_title">MagnetCOIL — magnetic exposure of <i>S. cerevisiae</i></h3>
+              <p class="project-card__desc" data-i18n="p_magnetcoil_desc">I built an ESP32 and Python system to
+                test whether combining static and alternating magnetic fields changed CO₂
+                production in yeast. I characterized the coil (10.95&nbsp;mH and a linear current-to-field
+                response) and programmed 540–615&nbsp;Hz sweeps in 0.5&nbsp;Hz steps, logging CO₂ over 10-minute
+                runs. In this project with Leonardo Makinistián, we found no statistically significant
+                differences from the control.</p>
               <button type="button" class="more-btn" hidden aria-expanded="false"><span class="more-btn__open"
-                  data-i18n="read_more">Leer más</span><span class="more-btn__close"
-                  data-i18n="read_less">Leer menos</span></button>
-              <div class="project-tags" data-i18n="p_magnetcoil_tags"><span>ESP32</span><span>Python</span><span>Adquisición
-                  de datos</span><span>Caracterización de campos</span><span>Modelado 3D</span></div>
+                  data-i18n="read_more">Read more</span><span class="more-btn__close"
+                  data-i18n="read_less">Read less</span></button>
+              <div class="project-tags" data-i18n="p_magnetcoil_tags"><span>ESP32</span><span>Python</span><span>Data acquisition</span><span>Field characterisation</span><span>3D modelling</span></div>
               <div class="project-links">
-                <a href="Poster%20MagnetCOIL.pdf" target="_blank" rel="noopener" data-i18n="cta_poster">Póster
-                  (PDF)</a>
+                <a href="Poster%20MagnetCOIL.pdf" target="_blank" rel="noopener" data-i18n="cta_poster">Poster (PDF)</a>
               </div>
             </div>
           </article>
@@ -212,44 +207,42 @@
           <article class="project-card">
             <div class="project-card__media project-card__media--natural">
               <img src="Deforestacion/provincias.png" loading="lazy"
-                alt="Gráfico comparando la pérdida de bosque nativo de San Luis con las provincias vecinas a lo largo de dos décadas">
+                data-i18n-alt="p_defor_alt"
+                alt="Chart comparing native forest loss in San Luis and neighboring provinces over two decades.">
             </div>
             <div class="project-card__body">
-              <h3 class="project-card__title" data-i18n="p_defor_title">Deforestación en San Luis</h3>
-              <p class="project-card__desc" data-i18n="p_defor_desc">Tomé dos décadas de datos públicos de pérdida de
-                bosque nativo e incendios y los convertí en gráficos que separan una causa de la otra: 2023 tuvo menos
-                incendios que el año anterior y, al mismo tiempo, fue el año de más deforestación en veinte años.
-                También comparé la serie de San Luis contra las provincias vecinas y mapeé los planes de
-                conservación.</p>
+              <h3 class="project-card__title" data-i18n="p_defor_title">Deforestation in San Luis</h3>
+              <p class="project-card__desc" data-i18n="p_defor_desc">I charted two decades of public data on
+                native forest loss and wildfires. In 2023 there were fewer fires than the year before, yet forest
+                loss was the highest in twenty years. I also compared San Luis with neighboring provinces and
+                mapped conservation plans.</p>
               <button type="button" class="more-btn" hidden aria-expanded="false"><span class="more-btn__open"
-                  data-i18n="read_more">Leer más</span><span class="more-btn__close"
-                  data-i18n="read_less">Leer menos</span></button>
-              <div class="project-tags" data-i18n="p_defor_tags"><span>Análisis de datos</span><span>Datos
-                  públicos</span><span>Series temporales</span><span>Visualización</span></div>
+                  data-i18n="read_more">Read more</span><span class="more-btn__close"
+                  data-i18n="read_less">Read less</span></button>
+              <div class="project-tags" data-i18n="p_defor_tags"><span>Data analysis</span><span>Public data</span><span>Time series</span><span>Visualisation</span></div>
               <div class="project-links">
-                <a href="deforestacion.html" data-i18n="cta_detail">Ver el proyecto</a>
+                <a href="deforestacion.html" data-i18n="cta_detail">View the project</a>
               </div>
             </div>
           </article>
 
           <!-- Controlador PID -->
           <article class="project-card">
-            <!-- TODO (Kier): la descripción es genérica porque no sé si el proyecto es hardware,
-                 firmware o simulación: decime cuál y la ajusto. Tampoco le puse año (2018 en la
-                 versión anterior del sitio) por si preferís omitirlo. -->
             <div class="project-card__media project-card__media--natural">
               <img src="Arte/pid-dinamica-termica.png" loading="lazy"
-                alt="Gráfico de la dinámica térmica de un recipiente bajo control PID: la temperatura de la resistencia y de la base en función del tiempo, subiendo hasta estabilizarse cerca de los 40 minutos, con la base sobre la temperatura de consigna de unos 47 °C.">
+                data-i18n-alt="p_pid_alt"
+                alt="Chart tracking temperatures at the heater and the base of the container. The base levels off near 47 °C after about 40 minutes.">
             </div>
             <div class="project-card__body">
-              <h3 class="project-card__title" data-i18n="p_pid_title">Controlador PID</h3>
-              <p class="project-card__desc" data-i18n="p_pid_desc">Implementación de un controlador PID: lazo cerrado
-                sobre una variable medida, con ajuste de las constantes proporcional, integral y derivativa.</p>
+              <h3 class="project-card__title" data-i18n="p_pid_title">PID Controller</h3>
+              <p class="project-card__desc" data-i18n="p_pid_desc">A physics colleague and I built a closed-loop
+                temperature controller for tempering chocolate using an Arduino, sensors, and heating resistors.
+                We tuned the proportional, integral, and derivative constants. The temperature stabilized
+                after about 40 minutes, 2&nbsp;°C above the setpoint.</p>
               <button type="button" class="more-btn" hidden aria-expanded="false"><span class="more-btn__open"
-                  data-i18n="read_more">Leer más</span><span class="more-btn__close"
-                  data-i18n="read_less">Leer menos</span></button>
-              <div class="project-tags" data-i18n="p_pid_tags"><span>Control</span><span>Lazo
-                  cerrado</span><span>Electrónica</span></div>
+                  data-i18n="read_more">Read more</span><span class="more-btn__close"
+                  data-i18n="read_less">Read less</span></button>
+              <div class="project-tags" data-i18n="p_pid_tags"><span>Control</span><span>Closed loop</span><span>Electronics</span></div>
               <div class="project-links">
                 <a href="https://github.com/KierPrev/PIDController" target="_blank" rel="noopener"
                   data-i18n="cta_repo">Repo</a>
@@ -261,32 +254,30 @@
 
         <!-- Resto del trabajo: colapsado de entrada -->
         <details class="worklist-wrap">
-          <summary class="worklist-title"><span data-i18n="worklist_title">Más trabajo</span><span class="worklist-count" aria-hidden="true">6</span></summary>
+          <summary class="worklist-title"><span data-i18n="worklist_title">More work</span><span class="worklist-count" aria-hidden="true">6</span></summary>
         <ul class="worklist">
           <li>
             <a href="Pluvi%C3%B3metro%20-%20Proy.%20Investigaci%C3%B3n%20CyT.pdf" target="_blank" rel="noopener">
-              <span class="worklist__title" data-i18n="electronic_rain_gauge">Pluviómetro electrónico</span>
+              <span class="worklist__title" data-i18n="electronic_rain_gauge">Electronic Rain Gauge</span>
               <span class="worklist__year">2019</span>
-              <span class="worklist__desc" data-i18n="w_rain_desc">Pluviómetro autónomo de bajo costo con hardware y
-                software libre: mide el nivel de un reservorio con un sensor de distancia. Comparamos la precisión de
-                un sensor láser (IR) contra uno de ultrasonido. Trabajo en co-autoría (IMASL, UNSL–CONICET).</span>
+              <span class="worklist__desc" data-i18n="w_rain_desc">Our team developed two low-cost autonomous
+                rain gauge prototypes using open hardware and software. Both measured the water level in a reservoir.
+                We compared the accuracy of infrared laser and ultrasonic distance sensors. Co-authored work
+                (IMASL, UNSL–CONICET).</span>
             </a>
           </li>
           <li>
             <a href="https://kier.ar/magnetobiologia" target="_blank" rel="noopener">
-              <span class="worklist__title" data-i18n="magnetobiology_mindmap">Mapa Mental Magnetobiología</span>
+              <span class="worklist__title" data-i18n="magnetobiology_mindmap">Magnetobiology Mind Map</span>
               <span class="worklist__year">2025</span>
-              <!-- TODO (Kier): describí esto en una línea y lo reemplazo — el mapa vive fuera de
-                   este repo, así que no tengo de dónde sacar una descripción fiel. -->
-              <span class="worklist__desc" data-i18n="w_mindmap_desc">Mapa navegable del campo de la magnetobiología.</span>
+              <span class="worklist__desc" data-i18n="w_mindmap_desc">A navigable collection of notes on how living things interact with magnetic fields.</span>
             </a>
           </li>
           <li>
             <a href="https://github.com/KierPrev/tesis-magnetobiologia-latex" target="_blank" rel="noopener">
-              <span class="worklist__title" data-i18n="thesis_latex">Tesis en LaTeX (repo público)</span>
+              <span class="worklist__title" data-i18n="thesis_latex">Thesis in LaTeX (public repo)</span>
               <span class="worklist__year">2026</span>
-              <span class="worklist__desc" data-i18n="w_latex_desc">El documento de la tesis se escribe en LaTeX y su
-                desarrollo es público.</span>
+              <span class="worklist__desc" data-i18n="w_latex_desc">The thesis document is written in LaTeX and its development is public.</span>
             </a>
           </li>
           <li>
@@ -294,57 +285,51 @@
               <span class="worklist__title">LibreLab UNSL</span>
               <span class="worklist__year">2022</span>
               <!-- TODO (Kier): confirmame qué fue tu rol acá y ajusto la línea. -->
-              <span class="worklist__desc" data-i18n="w_librelab_desc">Laboratorio de herramientas libres en la
-                Universidad Nacional de San Luis.</span>
+              <span class="worklist__desc" data-i18n="w_librelab_desc">A free-tools laboratory at Universidad Nacional de San Luis.</span>
             </a>
           </li>
           <li>
             <a href="P%C3%B3ster%20Hidrodin%C3%A1mica%20-%20Kiernan%20Preve.pdf" target="_blank" rel="noopener">
-              <span class="worklist__title" data-i18n="hydrodynamics">Hidrodinámica</span>
+              <span class="worklist__title" data-i18n="hydrodynamics">Hydrodynamics</span>
               <span class="worklist__year">2019</span>
               <!-- TODO (Kier): el PDF es una imagen escaneada, no pude leer el texto para
                    describirlo. Pasame una línea y la pongo. -->
-              <span class="worklist__desc" data-i18n="w_hidro_desc">Póster de un trabajo experimental de
-                hidrodinámica.</span>
+              <span class="worklist__desc" data-i18n="w_hidro_desc">Poster from an experimental hydrodynamics project.</span>
             </a>
           </li>
           <li>
             <a href="https://github.com/KierPrev" target="_blank" rel="noopener">
-              <span class="worklist__title" data-i18n="github_projects">Proyectos en GitHub</span>
+              <span class="worklist__title" data-i18n="github_projects">GitHub Projects</span>
               <span class="worklist__year">→</span>
-              <span class="worklist__desc" data-i18n="w_github_desc">Código de análisis, instrumentación y
-                experimentos sueltos.</span>
+              <span class="worklist__desc" data-i18n="w_github_desc">Analysis code, instrumentation, and one-off experiments.</span>
             </a>
           </li>
         </ul>
         </details>
       </section>
 
-      <!-- ===================== FUERA DEL LAB ===================== -->
+      <!-- ===================== PROYECTOS CREATIVOS ===================== -->
       <section class="section-block" id="fuera-del-lab">
-        <h2 class="block-title" data-i18n="beyond_title">Fuera del lab</h2>
-        <p class="block-sub" data-i18n="beyond_sub">Escribo novelas, produzco música y hago videos. La misma
-          curiosidad, otras herramientas.</p>
+        <h2 class="block-title" data-i18n="beyond_title">Creative work</h2>
 
         <div class="project-grid">
 
           <!-- Escritura -->
           <article class="project-card" id="escritura">
             <div class="project-card__media project-card__media--fit">
-              <img src="Arte/TapaWEB.png" loading="lazy" alt="Tapa de la novela Dentro del origen">
+              <img src="Arte/TapaWEB.png" loading="lazy" data-i18n-alt="b_writing_alt" alt="Cover of the novel Dentro del origen.">
             </div>
             <div class="project-card__body">
-              <h3 class="project-card__title" data-i18n="b_writing_title">Escritura</h3>
-              <p class="project-card__desc" data-i18n="b_writing_desc">Ciencia ficción. Una novela publicada y su
-                continuación en curso.</p>
+              <h3 class="project-card__title" data-i18n="b_writing_title">Writing</h3>
+              <p class="project-card__desc" data-i18n="b_writing_desc">Science fiction. One published novel and its sequel in progress.</p>
               <ul class="card-list">
                 <li>
-                  <a href="https://www.wattpad.com/story/396226382-andra-m%C3%A1s-all%C3%A1-del-origen" target="_blank"
+                  <a href="https://www.wattpad.com/story/396226382-andra-m%C3%A1s-all%C3%A1-del-origen" lang="es" target="_blank"
                     rel="noopener">Andra: Más allá del origen</a>
-                  <span class="card-list__meta">· <span data-i18n="writing">Escribiendo...</span></span>
+                  <span class="card-list__meta">· <span data-i18n="writing">Writing</span></span>
                 </li>
                 <li>
-                  <a href="dentrodelorigen.html">Dentro del origen</a>
+                  <a href="dentrodelorigen.html" lang="es" hreflang="es">Dentro del origen</a>
                   <span class="card-list__meta">· 2023</span>
                 </li>
               </ul>
@@ -354,10 +339,8 @@
           <!-- Música -->
           <article class="project-card" id="musica">
             <div class="project-card__body">
-              <h3 class="project-card__title" data-i18n="b_music_title">Música</h3>
-              <p class="project-card__role" data-i18n="b_music_role">Productora musical (UNSL)</p>
-              <p class="project-card__desc" data-i18n="b_music_desc">Composición y producción. Bandas sonoras y piezas
-                propias, en SoundCloud.</p>
+              <h3 class="project-card__title" data-i18n="b_music_title">Music</h3>
+              <p class="project-card__desc" data-i18n="b_music_desc">Soundtracks and original compositions I’ve written and produced.</p>
               <ul class="card-list">
                 <li>
                   <a href="https://soundcloud.com/kierprev/rumbos" target="_blank" rel="noopener">Rumbos</a>
@@ -385,7 +368,7 @@
           <article class="project-card" id="videos">
             <div class="project-card__body">
               <h3 class="project-card__title" data-i18n="b_video_title">Videos</h3>
-              <p class="project-card__desc" data-i18n="b_video_desc">Divulgación en video, en español e inglés.</p>
+              <p class="project-card__desc" data-i18n="b_video_desc">Science communication on video, in Spanish and English.</p>
               <!-- Se llena con los últimos videos del canal si el fetch funciona; si no, queda vacío
                    y el botón de abajo sigue llevando al canal. -->
               <ul class="card-list" id="latest-videos-list" hidden></ul>
@@ -405,9 +388,9 @@
   <!-- Popup de contacto -->
   <div id="contactModal" aria-hidden="true">
     <div class="contact-card" role="dialog" aria-modal="true" aria-labelledby="contactTitle">
-      <button class="contact-close" id="closeContact" aria-label="Cerrar">&times;</button>
-      <h2 id="contactTitle" data-i18n="contact_title">Escribime</h2>
-      <p class="contact-sub" data-i18n="contact_sub">Elegí el canal que prefieras. Respondo en horario de Argentina.</p>
+      <button type="button" class="contact-close" id="closeContact" aria-label="Close" data-i18n-label="close_contact">&times;</button>
+      <h2 id="contactTitle" data-i18n="contact_title">Get in touch</h2>
+      <p class="contact-sub" data-i18n="contact_sub">Pick whichever channel you prefer. I reply on Argentina time.</p>
 
       <a class="contact-row" href="mailto:contact@kier.ar">
         <i class="fas fa-envelope" aria-hidden="true"></i><span>contact@kier.ar</span>
@@ -518,220 +501,168 @@
       const openBtn = document.getElementById('openContact');
       const modal = document.getElementById('contactModal');
       const closeBtn = document.getElementById('closeContact');
+      const skipLink = document.querySelector('.skip-link');
+      const layout = document.querySelector('.layout');
+      const lastLink = modal.querySelector('.contact-row:last-child');
 
       const open = e => {
-        e.preventDefault();            // si JS falla, el href lleva a contacto.html igual
+        if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+        e.preventDefault(); // si JS falla, el href lleva a contacto.html igual
         modal.setAttribute('aria-hidden', 'false');
         document.body.classList.add('modal-open');
         closeBtn.focus();
+        layout.inert = skipLink.inert = true;
       };
       const close = () => {
-        modal.setAttribute('aria-hidden', 'true');
+        layout.inert = skipLink.inert = false;
         document.body.classList.remove('modal-open');
         openBtn.focus();
+        modal.setAttribute('aria-hidden', 'true');
       };
 
+      openBtn.setAttribute('aria-haspopup', 'dialog');
       openBtn.addEventListener('click', open);
       closeBtn.addEventListener('click', close);
       modal.addEventListener('click', e => { if (e.target === modal) close(); });
-      document.addEventListener('keydown', e => {
-        if (e.key === 'Escape' && modal.getAttribute('aria-hidden') === 'false') close();
+      modal.addEventListener('keydown', e => {
+        if (e.key === 'Escape') close();
+        if (e.key !== 'Tab') return;
+        const first = e.shiftKey ? lastLink : closeBtn;
+        const last = e.shiftKey ? closeBtn : lastLink;
+        if (document.activeElement === last) {
+          e.preventDefault();
+          first.focus();
+        }
       });
     })();
   </script>
 
   <script>
-    // Sistema de internacionalización simplificado
+    // El HTML es la versión en inglés. La elección se conserva al volver a la portada en la misma pestaña.
     (function () {
-      // Diccionario de traducción
-      const I18N = {
-        es: {
-          skip_link: "Saltar al contenido",
-          sidenav_role: "Física · Instrumentación",
-          nav_work: "Trabajo",
-          nav_more: "Más",
+      const ES = {
+        skip_link: "Saltar al contenido",
+        sections_label: "Secciones",
+        nav_work: "Trabajo",
+        nav_more: "Más",
 
-          p_defor_title: "Deforestación en San Luis",
-          p_defor_desc: "Tomé dos décadas de datos públicos de pérdida de bosque nativo e incendios y los convertí en gráficos que separan una causa de la otra: 2023 tuvo menos incendios que el año anterior y, al mismo tiempo, fue el año de más deforestación en veinte años. También comparé la serie de San Luis contra las provincias vecinas y mapeé los planes de conservación.",
-          p_defor_tags: "<span>Análisis de datos</span><span>Datos públicos</span><span>Series temporales</span><span>Visualización</span>",
+        p_defor_title: "Deforestación en San Luis",
+        p_defor_desc: "Comparé dos décadas de datos públicos sobre pérdida de bosque nativo e incendios. En 2023 hubo menos incendios que el año anterior y, a la vez, se registró la mayor deforestación en veinte años. También comparé la serie de San Luis con las de las provincias vecinas y mapeé los planes de conservación.",
+        p_defor_alt: "Gráfico que compara dos décadas de pérdida de bosque nativo en San Luis y las provincias vecinas.",
+        p_defor_tags: "<span>Análisis de datos</span><span>Datos públicos</span><span>Series temporales</span><span>Visualización</span>",
 
-          worklist_title: "Más trabajos",
-          read_more: "Leer más",
-          read_less: "Leer menos",
-          w_rain_desc: "Pluviómetro autónomo de bajo costo con hardware y software libre: mide el nivel de un reservorio con un sensor de distancia. Comparamos la precisión de un sensor láser (IR) contra uno de ultrasonido. Trabajo en co-autoría (IMASL, UNSL–CONICET).",
-          w_mindmap_desc: "Mapa navegable del campo de la magnetobiología.",
-          w_latex_desc: "El documento de la tesis se escribe en LaTeX y su desarrollo es público.",
-          w_librelab_desc: "Laboratorio de herramientas libres en la Universidad Nacional de San Luis.",
-          w_hidro_desc: "Póster de un trabajo experimental de hidrodinámica.",
-          w_github_desc: "Código de análisis, instrumentación y experimentos sueltos.",
+        worklist_title: "Más trabajos",
+        read_more: "Leer más",
+        read_less: "Leer menos",
+        w_rain_desc: "En equipo desarrollamos dos prototipos de pluviómetro autónomo de bajo costo con hardware y software libres. Los dos medían el nivel de agua de un reservorio y comparamos la precisión de un sensor láser infrarrojo con la de uno ultrasónico. Trabajo en coautoría (IMASL, UNSL–CONICET).",
+        w_mindmap_desc: "Mapa navegable de notas sobre cómo interactúan los seres vivos con los campos magnéticos.",
+        w_latex_desc: "El documento de la tesis se escribe en LaTeX y su desarrollo es público.",
+        w_librelab_desc: "Laboratorio de herramientas libres en la Universidad Nacional de San Luis.",
+        w_hidro_desc: "Póster de un trabajo experimental de hidrodinámica.",
+        w_github_desc: "Código de análisis, instrumentación y experimentos sueltos.",
 
-          tagline: "Diseño y construyo sistemas de medición.",
-          tagline_also: "La curiosidad nos va a salvar.",
-          tagline_sub: "Licenciatura en Física (UNSL) · tesis en magnetobiología (en curso).",
-          projects: "Proyectos",
-          about: "Acerca de mí",
-          blog: "Blog",
-          contact: "Contacto",
+        tagline: "Me gusta crear cosas que todavía no existen.",
+        tagline_detail: "La física es mi punto de partida.",
+        projects: "Proyectos",
+        about: "Acerca de mí",
+        blog: "Blog",
+        contact: "Contacto",
 
-          projects_title: "Proyectos",
+        projects_title: "Ciencia y tecnología",
 
-          p_thesis_title: "Campos magnéticos y germinación de <i>Zea mays</i>",
-          p_thesis_desc: "Construí el experimento completo: torre de exposición impresa en 3D, caracterización experimental y numérica de los imanes, un sistema propio de adquisición de imágenes y visión por computadora para medir plántulas sin hacerlo a mano. Antes de medir cualquier efecto corrí tres controles negativos de 72&nbsp;h (81 bandejas) para caracterizar el piso de ruido del montaje.",
-          p_thesis_tags: "<span>Diseño experimental</span><span>Impresión 3D</span><span>Python</span><span>OpenCV</span><span>Estadística</span>",
+        p_thesis_title: "Campos magnéticos y germinación de <i>Zea mays</i>",
+        p_thesis_desc: "Diseñé y construí una torre de exposición impresa en 3D y un sistema de captura de imágenes para estudiar cómo afectan los campos magnéticos estáticos a la germinación del maíz. Escribí código de visión por computadora para medir las plántulas y caractericé los imanes con mediciones y simulaciones. Corrí tres controles negativos de 72&nbsp;h (81 bandejas) para estimar la variabilidad del montaje antes de medir posibles efectos.",
+        p_thesis_alt: "Corte xz del campo Bz del imán cerámico, medido y simulado, con una foto de la bandeja de exposición impresa en 3D y las semillas de maíz.",
+        p_thesis_tags: "<span>Diseño experimental</span><span>Impresión 3D</span><span>Python</span><span>OpenCV</span><span>Estadística</span>",
 
-          p_magnetcoil_title: "MagnetCOIL — exposición magnética de <i>S. cerevisiae</i>",
-          p_magnetcoil_desc: "Medí si un campo estático sumado a uno alterno modula la producción de CO₂ de un cultivo de levaduras. Caractericé la bobina (10,95&nbsp;mH, respuesta lineal corriente–campo) y armé el control con ESP32 y Python: barrido de frecuencia de 540 a 615&nbsp;Hz en pasos de 0,5&nbsp;Hz y registro del sensor de CO₂ en corridas de 10 minutos.",
-          p_magnetcoil_tags: "<span>ESP32</span><span>Python</span><span>Adquisición de datos</span><span>Caracterización de campos</span><span>Modelado 3D</span>",
-
-
-          p_pid_title: "Controlador PID",
-          p_pid_desc: "Implementación de un controlador PID: lazo cerrado sobre una variable medida, con ajuste de las constantes proporcional, integral y derivativa.",
-          p_pid_tags: "<span>Control</span><span>Lazo cerrado</span><span>Electrónica</span>",
-
-          cta_detail: "Ver el proyecto",
-          cta_latex: "Repo LaTeX",
-          cta_repo: "Repo",
-          cta_poster: "Póster (PDF)",
-          cta_soundcloud: "SoundCloud",
-          cta_youtube: "YouTube",
-
-          magnetobiology_mindmap: "Mapa Mental Magnetobiología",
-          thesis_latex: "Tesis en LaTeX (repo público)",
-          electronic_rain_gauge: "Pluviómetro electrónico",
-          hydrodynamics: "Hidrodinámica",
-          github_projects: "Proyectos en GitHub",
-
-          beyond_title: "Mis creaciones",
-          creations_nav: "Creaciones",
-          beyond_sub: "Escribo novelas, produzco música y hago videos. La misma curiosidad, otras herramientas.",
-          b_writing_title: "Escritura",
-          b_writing_desc: "Ciencia ficción. Una novela publicada y su continuación en curso.",
-          writing: "Escribiendo...",
-          b_music_title: "Música",
-          b_music_role: "Productora musical (UNSL)",
-          b_music_desc: "Composición y producción. Bandas sonoras y piezas propias, en SoundCloud.",
-          b_video_title: "Videos",
-          b_video_desc: "Divulgación en video, en español e inglés.",
-
-          contact_title: "Escribime",
-          contact_sub: "Elegí el canal que prefieras. Respondo en horario de Argentina."
-        },
-        en: {
-          skip_link: "Skip to content",
-          sidenav_role: "Physics · Instrumentation",
-          nav_work: "Work",
-          nav_more: "More",
-
-          p_defor_title: "Deforestation in San Luis",
-          p_defor_desc: "I took two decades of public data on native forest loss and wildfires and turned it into charts that pull the two causes apart: 2023 had fewer fires than the year before and was, at the same time, the worst year for deforestation in twenty years. I also compared the San Luis series against neighbouring provinces and mapped the conservation plans.",
-          p_defor_tags: "<span>Data analysis</span><span>Public data</span><span>Time series</span><span>Visualisation</span>",
-
-          worklist_title: "More work",
-          read_more: "Read more",
-          read_less: "Read less",
-          w_rain_desc: "A low-cost autonomous rain gauge built on free hardware and software: it reads the water level in a reservoir with a distance sensor. We compared the accuracy of a laser (IR) sensor against an ultrasonic one. Co-authored work (IMASL, UNSL–CONICET).",
-          w_mindmap_desc: "A navigable map of the magnetobiology field.",
-          w_latex_desc: "The thesis document is written in LaTeX and its development is public.",
-          w_librelab_desc: "A free-tools laboratory at Universidad Nacional de San Luis.",
-          w_hidro_desc: "Poster from an experimental hydrodynamics project.",
-          w_github_desc: "Analysis code, instrumentation, and one-off experiments.",
-
-          tagline: "I design and build measurement systems.",
-          tagline_also: "Curiosity will save us.",
-          tagline_sub: "Physics degree, UNSL · thesis in magnetobiology (in progress).",
-          projects: "Projects",
-          about: "About me",
-          blog: "Blog",
-          contact: "Contact",
-
-          projects_title: "Projects",
-
-          p_thesis_title: "Magnetic fields & <i>Zea mays</i> germination",
-          p_thesis_desc: "I built the whole experiment: a 3D-printed exposure tower, experimental and numerical characterisation of the magnets, a purpose-built image acquisition system, and computer vision to measure seedlings without doing it by hand. Before measuring any effect I ran three 72&nbsp;h negative controls (81 trays) to characterise the setup's own noise floor.",
-          p_thesis_tags: "<span>Experimental design</span><span>3D printing</span><span>Python</span><span>OpenCV</span><span>Statistics</span>",
-
-          p_magnetcoil_title: "MagnetCOIL — magnetic exposure of <i>S. cerevisiae</i>",
-          p_magnetcoil_desc: "I measured whether a static field plus an alternating one modulates CO₂ output from a yeast culture. I characterised the coil (10.95&nbsp;mH, linear current-to-field response) and built the control stack on an ESP32 with Python: a 540–615&nbsp;Hz frequency sweep in 0.5&nbsp;Hz steps, logging the CO₂ sensor over 10-minute runs.",
-          p_magnetcoil_tags: "<span>ESP32</span><span>Python</span><span>Data acquisition</span><span>Field characterisation</span><span>3D modelling</span>",
+        p_magnetcoil_title: "MagnetCOIL — exposición magnética de <i>S. cerevisiae</i>",
+        p_magnetcoil_desc: "Construí un sistema con ESP32 y Python para probar si la combinación de un campo magnético estático y uno alterno cambiaba la producción de CO₂ en levaduras. Caractericé la bobina (10,95&nbsp;mH y respuesta lineal entre corriente y campo) y programé barridos de 540 a 615&nbsp;Hz en pasos de 0,5&nbsp;Hz, con registro de CO₂ durante corridas de 10 minutos. En el trabajo con Leonardo Makinistián no encontramos diferencias estadísticamente significativas frente al control.",
+        p_magnetcoil_alt: "Póster de MagnetCOIL sobre la exposición de S. cerevisiae a campos magnéticos estáticos y alternos.",
+        p_magnetcoil_tags: "<span>ESP32</span><span>Python</span><span>Adquisición de datos</span><span>Caracterización de campos</span><span>Modelado 3D</span>",
 
 
-          p_pid_title: "PID Controller",
-          p_pid_desc: "Implementation of a PID controller: a closed loop over a measured variable, with tuning of the proportional, integral, and derivative constants.",
-          p_pid_tags: "<span>Control</span><span>Closed loop</span><span>Electronics</span>",
+        p_pid_title: "Controlador PID",
+        p_pid_desc: "Con una colega de Física armamos un sistema de lazo cerrado con Arduino, sensores y resistencias para controlar la temperatura al templar chocolate. Ajustamos las constantes proporcional, integral y derivativa. La temperatura se estabilizó en unos 40 minutos, 2&nbsp;°C por encima de la consigna.",
+        p_pid_alt: "Gráfico de temperatura en la resistencia y en la base del recipiente. La base se estabiliza cerca de 47 °C en unos 40 minutos.",
+        p_pid_tags: "<span>Control</span><span>Lazo cerrado</span><span>Electrónica</span>",
 
-          cta_detail: "View the project",
-          cta_latex: "LaTeX repo",
-          cta_repo: "Repo",
-          cta_poster: "Poster (PDF)",
-          cta_soundcloud: "SoundCloud",
-          cta_youtube: "YouTube",
+        cta_detail: "Ver el proyecto",
+        cta_latex: "Repo LaTeX",
+        cta_repo: "Repo",
+        cta_poster: "Póster (PDF)",
+        cta_soundcloud: "SoundCloud",
+        cta_youtube: "YouTube",
 
-          magnetobiology_mindmap: "Magnetobiology Mind Map",
-          thesis_latex: "Thesis in LaTeX (public repo)",
-          electronic_rain_gauge: "Electronic Rain Gauge",
-          hydrodynamics: "Hydrodynamics",
-          github_projects: "GitHub Projects",
+        magnetobiology_mindmap: "Mapa Mental Magnetobiología",
+        thesis_latex: "Tesis en LaTeX (repo público)",
+        electronic_rain_gauge: "Pluviómetro electrónico",
+        hydrodynamics: "Hidrodinámica",
+        github_projects: "Proyectos en GitHub",
 
-          beyond_title: "My creations",
-          creations_nav: "Creations",
-          beyond_sub: "I write novels, produce music, and make videos. Same curiosity, different tools.",
-          b_writing_title: "Writing",
-          b_writing_desc: "Science fiction. One published novel and its sequel in progress.",
-          writing: "Writing",
-          b_music_title: "Music",
-          b_music_role: "Music producer (UNSL)",
-          b_music_desc: "Composition and production. Soundtracks and original pieces, on SoundCloud.",
-          b_video_title: "Videos",
-          b_video_desc: "Science communication on video, in Spanish and English.",
+        beyond_title: "Proyectos creativos",
+        creations_nav: "Creaciones",
+        b_writing_title: "Escritura",
+        b_writing_desc: "Ciencia ficción. Una novela publicada y su continuación en curso.",
+        b_writing_alt: "Tapa de la novela Dentro del origen.",
+        writing: "Escribiendo...",
+        b_music_title: "Música",
+        b_music_desc: "Bandas sonoras y piezas propias que compuse y produje.",
+        b_video_title: "Videos",
+        b_video_desc: "Divulgación en video, en español e inglés.",
 
-          contact_title: "Get in touch",
-          contact_sub: "Pick whichever channel you prefer. I reply on Argentina time."
-        }
+        contact_title: "Escribime",
+        close_contact: "Cerrar",
+        contact_sub: "Elegí el canal que prefieras. Respondo en horario de Argentina."
       };
 
-      function detectLang() {
-        const pref = (navigator.languages && navigator.languages[0]) || navigator.language || "es";
-        const lower = pref.toLowerCase();
-        if (lower.startsWith("en")) return "en";
-        if (lower.startsWith("es")) return "es";
-        return "es";
+      const langSwitch = document.querySelector('.language-switch');
+      const requested = new URLSearchParams(location.search).get('lang');
+      let lang = requested === 'es' ? 'es' : 'en';
+      try {
+        if (requested === 'es' || requested === 'en') {
+          sessionStorage.setItem('kier-language', lang);
+        } else {
+          lang = sessionStorage.getItem('kier-language') || lang;
+        }
+      } catch {
+        // El selector sigue funcionando por URL si el navegador bloquea el almacenamiento.
       }
 
-      function applyI18n(lang) {
-        document.documentElement.setAttribute("lang", lang);
-        const elements = document.querySelectorAll("[data-i18n]");
+      const spanish = lang === 'es';
+      if (spanish) {
+        document.documentElement.lang = 'es';
+        document.title = 'Lu Preve — Proyectos y creaciones';
+        document.querySelector('meta[name="description"]').content =
+          'Me gusta crear cosas que todavía no existen. La física es mi punto de partida. Soy Lu Preve y acá comparto mis experimentos, código, ficción y música.';
+        document.querySelectorAll('.cv-link').forEach(a => { a.href = 'cv-es.pdf'; });
+        const about = document.querySelector('.about-link');
+        about.href = 'unpocodemi.html';
+        about.hreflang = 'es';
 
-        // el CV cambia de archivo según el idioma: versión en español o en inglés
-        document.querySelectorAll("a.cv-link").forEach(a => {
-          a.setAttribute("href", lang === "es" ? "cv-es.pdf" : "cv.pdf");
+        document.querySelectorAll('[data-i18n]').forEach(el => {
+          // El diccionario propio contiene cursivas y etiquetas de las tarjetas.
+          el.innerHTML = ES[el.dataset.i18n];
         });
-        // "Acerca de mí" también tiene una página por idioma
-        document.querySelectorAll("a.about-link").forEach(a => {
-          a.setAttribute("href", lang === "es" ? "unpocodemi.html" : "aboutme.html");
+        document.querySelectorAll('[data-i18n-alt]').forEach(el => {
+          el.alt = ES[el.dataset.i18nAlt];
+        });
+        document.querySelectorAll('[data-i18n-label]').forEach(el => {
+          el.setAttribute('aria-label', ES[el.dataset.i18nLabel]);
         });
 
-        elements.forEach(el => {
-          const key = el.getAttribute("data-i18n");
-          const text = I18N[lang] && I18N[lang][key];
-          if (text) {
-            // innerHTML: el diccionario es estático y propio (permite <i> y <span> en los textos)
-            el.innerHTML = text;
-          } else {
-            console.warn(`Translation key not found: ${key} for language ${lang}`);
-          }
-        });
+        langSwitch.textContent = 'English';
+        langSwitch.lang = 'en';
+        langSwitch.hreflang = 'en';
       }
 
-      // Expuesto para que otros scripts (p. ej. los videos) sepan el idioma activo
-      window.__lang = detectLang();
-
-      if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', function () {
-          applyI18n(window.__lang);
-        });
-      } else {
-        applyI18n(window.__lang);
-      }
+      const updateLanguageLink = () => {
+        const url = new URL(location.href);
+        url.searchParams.set('lang', spanish ? 'en' : 'es');
+        langSwitch.href = url.href;
+      };
+      updateLanguageLink();
+      window.addEventListener('hashchange', updateLanguageLink);
+      langSwitch.hidden = false;
     })();
   </script>
 
